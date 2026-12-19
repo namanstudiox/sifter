@@ -11,3 +11,8 @@ smoke.log
 /Launch/Source/
 /Launch/*.mp4
 /Launch/*.wav
+
+# Local assets and notes from the original launch cut
+/Launch/README.md
+/Launch/Sifter-Poster.png
+/Launch/Sifter.en.srt
