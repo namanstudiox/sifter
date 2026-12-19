@@ -1,0 +1,13 @@
+bin/
+obj/
+artifacts/
+.vs/
+*.user
+smoke.log
+/Sifter/
+/Sifter-Updated/
+/Sifter-Windows.zip
+/Review/
+/Launch/Source/
+/Launch/*.mp4
+/Launch/*.wav
