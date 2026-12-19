@@ -4,6 +4,10 @@ Sifter is a Windows desktop app for sorting photos one swipe at a time. Choose y
 
 ![Sifter showing a road trip photo](docs/sifter.png)
 
+## Download
+
+[Download Sifter.exe](https://github.com/namanstudiox/sifter/releases/latest/download/Sifter.exe) and open it on 64-bit Windows. The standalone executable includes the .NET runtime.
+
 ## Run from source
 
 Install the .NET 8 SDK on Windows, then run:
